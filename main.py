@@ -5,6 +5,9 @@ Writes one funny excuse line to /output/entry.txt.
 
 import os
 
+# Joke structure: a specific personal detail (the ex's birthday, March 14)
+# sets up a believable password, then the twist reframes forgetting it as
+# the brain archiving that date under "trauma: do not open."
 LINE = (
     "It was my ex's birthday, March 14 — but since the breakup my "
     "brain moved it to a folder labeled 'trauma: do not open.'"
